@@ -24,4 +24,4 @@ This project evaluates several widely-used AI-generated text detection tools and
 
 Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/ai-text-detection-bias.git
+   git clone https://github.com/ahmadrpratama/ai-text-detection-bias.git
